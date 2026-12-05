@@ -1,4 +1,4 @@
-# Desafio 02 — Cinema no Maranhão: o que move o público nas salas?
+# Desafio 02 — Cinema no Maranhão: o que move o público nas salas ?
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USUARIO/REPOSITORIO/blob/main/desafio02_cinema_maranhao.ipynb)
 
